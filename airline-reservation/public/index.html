@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Airline Ticket Reservation</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <img src="https://images.pexels.com/photos/912050/pexels-photo-912050.jpeg" 
+             alt="Airline Header" class="header-img">
+        <h1>Airline Ticket Reservation</h1>
+    </header>
+    <div class="form-container">
+        <form id="reservationForm" action="/reserve" method="POST">
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="flightDate">Flight Date:</label>
+            <input type="date" id="flightDate" name="flightDate" required>
+            <label><input type="checkbox" id="roundTrip" name="roundTrip"> Round-Trip</label>
+            <div id="returnDateContainer" class="hidden">
+                <label for="returnDate">Return Date:</label>
+                <input type="date" id="returnDate" name="returnDate">
+            </div>
+            <button type="submit">Reserve Ticket</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

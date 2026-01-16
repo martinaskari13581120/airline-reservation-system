@@ -1,0 +1,18 @@
+{
+  "name": "airline-reservation",
+  "version": "1.0.0",
+  "description": "This project is a simple airline reservation web application built using: - HTML, CSS, JavaScript - Node.js + Express - Nodemailer",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "express": "^5.1.0",
+    "nodemailer": "^7.0.10"
+  }
+}
